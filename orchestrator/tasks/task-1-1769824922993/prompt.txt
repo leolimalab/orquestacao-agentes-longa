@@ -1,0 +1,10 @@
+Research and choose the appropriate programming language and libraries for web scraping (e.g., Python with BeautifulSoup or Scrapy).
+
+IMPORTANT INSTRUCTIONS:
+- Write code in Python (default language)
+- Create complete, working, and syntactically correct code
+- Save all output files to the current directory
+- Include proper error handling
+- Add comments explaining the code
+- DO NOT ask for clarification, just implement the solution
+- Start coding immediately, avoid excessive analysis

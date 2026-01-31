@@ -1,0 +1,59 @@
+{
+  "checkpoints": [
+    {
+      "checkpointId": "chk-ml1mlzvx-in2f",
+      "step": 5,
+      "timestamp": 1769822483181,
+      "filePath": "checkpoints/chk-ml1mlzvx-in2f.json"
+    },
+    {
+      "checkpointId": "chk-ml1mmmhj-wtgl",
+      "step": 5,
+      "timestamp": 1769822512471,
+      "filePath": "checkpoints/chk-ml1mmmhj-wtgl.json"
+    },
+    {
+      "checkpointId": "chk-ml1mnu7k-1x69",
+      "step": 9,
+      "timestamp": 1769822569136,
+      "filePath": "checkpoints/chk-ml1mnu7k-1x69.json"
+    },
+    {
+      "checkpointId": "chk-ml1mu7rk-5z6z",
+      "step": 3,
+      "timestamp": 1769822866640,
+      "filePath": "checkpoints/chk-ml1mu7rk-5z6z.json"
+    },
+    {
+      "checkpointId": "chk-ml1muo7w-wd2l",
+      "step": 3,
+      "timestamp": 1769822887964,
+      "filePath": "checkpoints/chk-ml1muo7w-wd2l.json"
+    },
+    {
+      "checkpointId": "chk-ml1mw1s9-kwu5",
+      "step": 8,
+      "timestamp": 1769822952201,
+      "filePath": "checkpoints/chk-ml1mw1s9-kwu5.json"
+    },
+    {
+      "checkpointId": "chk-ml1o3id8-6wfa",
+      "step": 9,
+      "timestamp": 1769824979900,
+      "filePath": "checkpoints/chk-ml1o3id8-6wfa.json"
+    },
+    {
+      "checkpointId": "chk-ml1o4c6t-l2ne",
+      "step": 5,
+      "timestamp": 1769825018549,
+      "filePath": "checkpoints/chk-ml1o4c6t-l2ne.json"
+    },
+    {
+      "checkpointId": "chk-ml1o547g-8tlp",
+      "step": 5,
+      "timestamp": 1769825054860,
+      "filePath": "checkpoints/chk-ml1o547g-8tlp.json"
+    }
+  ],
+  "lastCheckpointStep": 5
+}

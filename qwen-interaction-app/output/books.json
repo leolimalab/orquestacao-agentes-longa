@@ -1,0 +1,122 @@
+[
+    {
+        "title": "A Light in the ...",
+        "price": 51.77,
+        "rating": "Three",
+        "availability": "In stock"
+    },
+    {
+        "title": "Tipping the Velvet",
+        "price": 53.74,
+        "rating": "One",
+        "availability": "In stock"
+    },
+    {
+        "title": "Soumission",
+        "price": 50.1,
+        "rating": "One",
+        "availability": "In stock"
+    },
+    {
+        "title": "Sharp Objects",
+        "price": 47.82,
+        "rating": "Four",
+        "availability": "In stock"
+    },
+    {
+        "title": "Sapiens: A Brief History ...",
+        "price": 54.23,
+        "rating": "Five",
+        "availability": "In stock"
+    },
+    {
+        "title": "The Requiem Red",
+        "price": 22.65,
+        "rating": "One",
+        "availability": "In stock"
+    },
+    {
+        "title": "The Dirty Little Secrets ...",
+        "price": 33.34,
+        "rating": "Four",
+        "availability": "In stock"
+    },
+    {
+        "title": "The Coming Woman: A ...",
+        "price": 17.93,
+        "rating": "Three",
+        "availability": "In stock"
+    },
+    {
+        "title": "The Boys in the ...",
+        "price": 22.6,
+        "rating": "Four",
+        "availability": "In stock"
+    },
+    {
+        "title": "The Black Maria",
+        "price": 52.15,
+        "rating": "One",
+        "availability": "In stock"
+    },
+    {
+        "title": "Starving Hearts (Triangular Trade ...",
+        "price": 13.99,
+        "rating": "Two",
+        "availability": "In stock"
+    },
+    {
+        "title": "Shakespeare's Sonnets",
+        "price": 20.66,
+        "rating": "Four",
+        "availability": "In stock"
+    },
+    {
+        "title": "Set Me Free",
+        "price": 17.46,
+        "rating": "Five",
+        "availability": "In stock"
+    },
+    {
+        "title": "Scott Pilgrim's Precious Little ...",
+        "price": 52.29,
+        "rating": "Five",
+        "availability": "In stock"
+    },
+    {
+        "title": "Rip it Up and ...",
+        "price": 35.02,
+        "rating": "Five",
+        "availability": "In stock"
+    },
+    {
+        "title": "Our Band Could Be ...",
+        "price": 57.25,
+        "rating": "Three",
+        "availability": "In stock"
+    },
+    {
+        "title": "Olio",
+        "price": 23.88,
+        "rating": "One",
+        "availability": "In stock"
+    },
+    {
+        "title": "Mesaerion: The Best Science ...",
+        "price": 37.59,
+        "rating": "One",
+        "availability": "In stock"
+    },
+    {
+        "title": "Libertarianism for Beginners",
+        "price": 51.33,
+        "rating": "Two",
+        "availability": "In stock"
+    },
+    {
+        "title": "It's Only the Himalayas",
+        "price": 45.17,
+        "rating": "Two",
+        "availability": "In stock"
+    }
+]

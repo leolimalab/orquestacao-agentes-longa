@@ -1,0 +1,8 @@
+Task: Research and choose a programming language suitable for web scraping (e.g., Python, JavaScript).
+
+Requirements:
+1. Create complete, working code for this specific task
+2. Save all output files to the current directory
+3. Ensure the code is syntactically correct
+4. Include error handling where appropriate
+5. Add comments explaining the code

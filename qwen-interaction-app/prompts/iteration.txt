@@ -1,0 +1,25 @@
+Problem to solve:
+{{problem}}
+
+Current step: {{currentStep}} of {{maxSteps}}
+
+{{memoryContext}}
+
+Previous actions (last 10):
+{{previousActions}}
+
+{{#if lastResponse}}
+Your last action was: {{lastAction}}
+Last content: {{lastContent}}
+{{/if}}
+
+INSTRUCTIONS:
+1. Analyze the current state and progress
+2. Decide on the next logical action (think, code, analyze, validate, refine, complete)
+3. Provide your reasoning
+4. Execute the action
+5. Perform self-check
+
+Respond with valid JSON only following the system format.
+
+What is your next action?
